@@ -1,20 +1,14 @@
+using Microsoft.AspNetCore.Mvc;
+
 namespace Presentation.API.Middleware;
-using System;
-using System.Net;
-using System.Text.Json;
-using System.Threading.Tasks;
-using Microsoft.AspNetCore.Http;
-using Microsoft.Extensions.Logging;
 
 public class ExceptionMiddleware
 {
     private readonly RequestDelegate _next;
-    private readonly ILogger<ExceptionMiddleware> _logger;
 
-    public ExceptionMiddleware(RequestDelegate next, ILogger<ExceptionMiddleware> logger)
+    public ExceptionMiddleware(RequestDelegate next)
     {
         _next = next;
-        _logger = logger;
     }
 
     public async Task InvokeAsync(HttpContext context)
@@ -23,38 +17,45 @@ public class ExceptionMiddleware
         {
             await _next(context);
         }
-        catch (KeyNotFoundException ex)
-        {
-            _logger.LogWarning(ex, "Recurso no encontrado: {Message}", ex.Message);
-            await HandleExceptionAsync(context, HttpStatusCode.NotFound, "Recurso No Encontrado", ex.Message);
-        }
-        catch (InvalidOperationException ex)
-        {
-            _logger.LogWarning(ex, "Operación inválida: {Message}", ex.Message);
-            await HandleExceptionAsync(context, HttpStatusCode.BadRequest, "Solicitud Inválida", ex.Message);
-        }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "Error crítico interno no controlado.");
-            await HandleExceptionAsync(context, HttpStatusCode.InternalServerError, "Error Interno del Servidor", "Ocurrió un error inesperado al procesar la solicitud.");
+            await HandleExceptionAsync(context, ex);
         }
     }
 
-    private static async Task HandleExceptionAsync(HttpContext context, HttpStatusCode statusCode, string title, string detail)
+    private static async Task HandleExceptionAsync(
+        HttpContext context,
+        Exception exception)
     {
-        context.Response.ContentType = "application/problem+json";
-        context.Response.StatusCode = (int)statusCode;
-
-        var problemDetails = new
+        var statusCode = exception switch
         {
-            type = $"https://httpstatuses.com/{(int)statusCode}",
-            title = title,
-            status = (int)statusCode,
-            detail = detail,
-            instance = context.Request.Path.Value
+            KeyNotFoundException => StatusCodes.Status404NotFound,
+            InvalidOperationException => StatusCodes.Status400BadRequest,
+            _ => StatusCodes.Status500InternalServerError
         };
 
-        var json = JsonSerializer.Serialize(problemDetails);
-        await context.Response.WriteAsync(json);
+        var problemDetails = new ProblemDetails
+        {   Type = "about:blank",
+            Status = statusCode,
+            Title = statusCode switch
+            
+            {
+                404 => "Recurso no encontrado",
+                400 => "Solicitud no válida",
+                _ => "Error interno del servidor"
+            },
+            Detail = statusCode == 500
+                ? "Se ha producido un error interno."
+                : exception.Message,
+            Instance = context.Request.Path
+        };
+
+       context.Response.StatusCode = statusCode;
+context.Response.ContentType = "application/problem+json; charset=utf-8";
+
+await System.Text.Json.JsonSerializer.SerializeAsync(
+    context.Response.Body,
+    problemDetails
+);
     }
 }

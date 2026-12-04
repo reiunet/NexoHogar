@@ -3,15 +3,27 @@ using Core.Domain.Entities;
 
 namespace Core.Application.Services;
 
-public class ClienteService : IClienteRepository
+public class ClienteService : IClienteService
 {
-    // Dummy DB con lista en memoria
-    private static readonly List<Cliente> _clientes = new();
+    private readonly IClienteRepository _clienteRepository;
 
-    public IEnumerable<Cliente> ObtenerTodos() => _clientes;
+    public ClienteService(IClienteRepository clienteRepository)
+    {
+        _clienteRepository = clienteRepository;
+    }
+
+    public IEnumerable<Cliente> ObtenerTodos()
+    {
+        return _clienteRepository.ObtenerTodos();
+    }
+
+    public Cliente? ObtenerPorId(Guid id)
+    {
+        return _clienteRepository.ObtenerPorId(id);
+    }
 
     public void Agregar(Cliente cliente)
     {
-        _clientes.Add(cliente);
+        _clienteRepository.Agregar(cliente);
     }
 }
