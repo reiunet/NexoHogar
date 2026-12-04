@@ -2,16 +2,17 @@ using Presentation.API.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 1. Servicios al contenedor
+// Servicios al contenedor
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
+builder.Services.AddScoped<Core.Application.Interfaces.IClienteRepository, Core.Application.Services.ClienteService>();
 
 var app = builder.Build();
 
-// 2. Configurar pipeline HTTP
+// Configurar pipeline HTTP
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi(); // <-- Mapea OpenAPI
+    app.MapOpenApi();
 }
 
 // MIDDLEWARE
@@ -21,7 +22,7 @@ app.UseHttpsRedirection();
 app.UseAuthorization();
 app.MapControllers();
 
-// 4. Endpoint opcional
+// Endpoints
 app.MapGet("/health", () => Results.Ok(new { status = "OK", project = "NexoHogar" }));
 
 app.Run();
