@@ -120,6 +120,15 @@ app.MapGet("/prueba-ciclos-vida", (
     });
 });
 
+app.MapGet("/health", () =>
+{
+    return Results.Ok(new
+    {
+        status = "OK",
+        project = "NexoHogar"
+    });
+});
+
 app.Run();
 
 
