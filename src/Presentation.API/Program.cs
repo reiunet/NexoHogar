@@ -5,8 +5,18 @@ using Core.Domain.Entities;
 
 var builder = WebApplication.CreateBuilder(args);
 // Inyección de dependencias
+// Inyección de dependencias
+
+// Scoped: una instancia por petición HTTP
 builder.Services.AddScoped<IClienteRepository, ClienteRepository>();
 builder.Services.AddScoped<IClienteService, ClienteService>();
+builder.Services.AddScoped<ScopedOperation>();
+
+// Transient: una instancia cada vez que se solicita
+builder.Services.AddTransient<TransientOperation>();
+
+// Singleton: una única instancia durante la vida de la aplicación
+builder.Services.AddSingleton<SingletonOperation>();
 
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
@@ -77,7 +87,42 @@ app.MapGet("/prueba-di", (IClienteService clienteService) =>
     return Results.Ok(clienteService.ObtenerTodos());
 });
 
+app.MapGet("/prueba-ciclos-vida", (
+    TransientOperation transient1,
+    TransientOperation transient2,
+    ScopedOperation scoped1,
+    ScopedOperation scoped2,
+    SingletonOperation singleton1,
+    SingletonOperation singleton2) =>
+{
+    return Results.Ok(new
+    {
+        Transient = new
+        {
+            Instancia1 = transient1.OperationId,
+            Instancia2 = transient2.OperationId,
+            SonIguales = transient1.OperationId == transient2.OperationId
+        },
+
+        Scoped = new
+        {
+            Instancia1 = scoped1.OperationId,
+            Instancia2 = scoped2.OperationId,
+            SonIguales = scoped1.OperationId == scoped2.OperationId
+        },
+
+        Singleton = new
+        {
+            Instancia1 = singleton1.OperationId,
+            Instancia2 = singleton2.OperationId,
+            SonIguales = singleton1.OperationId == singleton2.OperationId
+        }
+    });
+});
+
 app.Run();
+
+
 
 record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
 {
