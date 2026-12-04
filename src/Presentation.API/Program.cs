@@ -7,7 +7,8 @@ var builder = WebApplication.CreateBuilder(args);
 // Servicios al contenedor
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
-builder.Services.AddScoped<Core.Application.Interfaces.IClienteRepository, Core.Application.Services.ClienteService>();
+builder.Services.AddScoped<Core.Application.Interfaces.IClienteRepository, Infrastructure.Repositories.ClienteRepository>();
+builder.Services.AddScoped<Core.Application.Interfaces.ITecnicoRepository, Infrastructure.Repositories.TecnicoRepository>();
 builder.Services.AddDbContext<NexoHogarDbContext>(options => options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 var app = builder.Build();
