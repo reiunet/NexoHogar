@@ -1,4 +1,6 @@
 using Presentation.API.Middleware;
+using Microsoft.EntityFrameworkCore;
+using Infrastructure.Persistence;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -6,6 +8,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddScoped<Core.Application.Interfaces.IClienteRepository, Core.Application.Services.ClienteService>();
+builder.Services.AddDbContext<NexoHogarDbContext>(options => options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 var app = builder.Build();
 

@@ -29,7 +29,7 @@ public class ClientesController : ControllerBase
         return Ok(new { mensaje = "Cliente agregado", id = cliente.Id });
     }
 
-    // Endpoints para el
+    // Endpoints:
     [HttpGet("error-404")]
     public IActionResult Forzar404()
     {
@@ -40,5 +40,22 @@ public class ClientesController : ControllerBase
     public IActionResult Forzar400()
     {
         throw new InvalidOperationException("Datos del cliente invalidos.");
+    }
+
+    [HttpGet("error-409")]
+    public IActionResult Forzar409()
+    {
+        throw new Core.Domain.Exceptions.ConflictException("Ya existe un cliente con ese ID.");
+    }
+
+    [HttpDelete("{id}")]
+    public IActionResult Delete(Guid id)
+    {
+        var cliente = _repository.ObtenerPorId(id);
+        if (cliente == null) 
+            throw new KeyNotFoundException("Cliente no encontrado.");
+
+        _repository.Eliminar(cliente);
+        return Ok(new { mensaje = "Cliente eliminado (Soft Delete)." });
     }
 }
