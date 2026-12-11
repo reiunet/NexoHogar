@@ -1,139 +1,121 @@
+using Presentation.API.Middleware;
+using Microsoft.EntityFrameworkCore;
+using Infrastructure.Persistence;
 using Core.Application.Interfaces;
-using Core.Application.Services;
 using Infrastructure.Repositories;
-using Core.Domain.Entities;
+using Core.Application.Services;
+using Infrastructure.Security;
+using Core.Application.Settings;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
+using System.Text;
+using FluentValidation;
+using FluentValidation.AspNetCore;
+using Core.Application.Validators.Material;
+using Core.Application.Validators.Herramienta;
 
 var builder = WebApplication.CreateBuilder(args);
-// Inyección de dependencias
-// Inyección de dependencias
 
-// Scoped: una instancia por petición HTTP
-builder.Services.AddScoped<IClienteRepository, ClienteRepository>();
-builder.Services.AddScoped<IClienteService, ClienteService>();
-builder.Services.AddScoped<ScopedOperation>();
+builder.Services.Configure<JwtSettings>(
+    builder.Configuration.GetSection("Jwt"));
 
-// Transient: una instancia cada vez que se solicita
-builder.Services.AddTransient<TransientOperation>();
-
-// Singleton: una única instancia durante la vida de la aplicación
-builder.Services.AddSingleton<SingletonOperation>();
-
-// Add services to the container.
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+// Servicios al contenedor
+builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
-var app = builder.Build();
-app.UseMiddleware<Presentation.API.Middleware.ExceptionMiddleware>();
+// DbContext
+builder.Services.AddDbContext<NexoHogarDbContext>(options => 
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// Configure the HTTP request pipeline.
+// Repositorios (Inyección de Dependencias)
+builder.Services.AddScoped<IClienteRepository, ClienteRepository>();
+builder.Services.AddScoped<ITecnicoRepository, TecnicoRepository>();
+builder.Services.AddScoped<IContratoRepository, ContratoRepository>();
+builder.Services.AddScoped<ICuadrillaRepository, CuadrillaRepository>();
+builder.Services.AddScoped<IOrdenServicioRepository, OrdenServicioRepository>();
+builder.Services.AddScoped<IMaterialRepository, MaterialRepository>();
+builder.Services.AddScoped<IHerramientaRepository, HerramientaRepository>();
+builder.Services.AddScoped<IConsumoOrdenRepository, ConsumoOrdenRepository>();
+
+// Servicios de Lógica de Negocio
+builder.Services.AddScoped<KpiService>();
+builder.Services.AddScoped<OrdenServicioValidator>();
+
+
+// Seguridad - Fase 3
+builder.Services.AddScoped<IUsuarioRepository, UsuarioRepository>();
+builder.Services.AddScoped<IPasswordHasher, PasswordHasher>();
+builder.Services.AddScoped<UsuarioSeeder>();
+builder.Services.AddScoped<IJwtService, JwtService>();
+builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddValidatorsFromAssemblyContaining<CrearMaterialValidator>();
+builder.Services.AddFluentValidationAutoValidation();
+
+var jwtSettings = builder.Configuration
+    .GetSection("Jwt")
+    .Get<JwtSettings>()
+    ?? throw new InvalidOperationException(
+        "No se encontró la configuración JWT.");
+
+var key = Encoding.UTF8.GetBytes(jwtSettings.SecretKey);
+
+builder.Services
+    .AddAuthentication(options =>
+    {
+        options.DefaultAuthenticateScheme =
+            JwtBearerDefaults.AuthenticationScheme;
+
+        options.DefaultChallengeScheme =
+            JwtBearerDefaults.AuthenticationScheme;
+    })
+    .AddJwtBearer(options =>
+    {
+        options.TokenValidationParameters = new TokenValidationParameters
+        {
+            ValidateIssuer = true,
+            ValidateAudience = true,
+            ValidateLifetime = true,
+            ValidateIssuerSigningKey = true,
+
+            ValidIssuer = jwtSettings.Issuer,
+            ValidAudience = jwtSettings.Audience,
+
+            IssuerSigningKey = new SymmetricSecurityKey(key),
+
+            ClockSkew = TimeSpan.Zero
+        };
+    });
+
+var app = builder.Build();
+
+using (var scope = app.Services.CreateScope())
+{
+    var seeder = scope.ServiceProvider
+        .GetRequiredService<UsuarioSeeder>();
+
+    await seeder.SeedAsync();
+}
+
+// Configurar pipeline HTTP
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 }
 
+// MIDDLEWARE
+
+// MIDDLEWARE
+app.UseMiddleware<ExceptionMiddleware>();
+
 app.UseHttpsRedirection();
 
-var summaries = new[]
-{
-    "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
-};
+app.UseAuthentication();
+app.UseAuthorization();
 
-app.MapGet("/weatherforecast", () =>
-{
-    var forecast =  Enumerable.Range(1, 5).Select(index =>
-        new WeatherForecast
-        (
-            DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
-            Random.Shared.Next(-20, 55),
-            summaries[Random.Shared.Next(summaries.Length)]
-        ))
-        .ToArray();
-    return forecast;
-})
-.WithName("GetWeatherForecast");
+app.MapControllers();
 
 
-// Endpoint de prueba: error 404
-app.MapGet("/prueba-error/404", () =>
-{
-    throw new KeyNotFoundException("Contrato no encontrado.");
-});
-
-// Endpoint de prueba: error 400
-app.MapGet("/prueba-error/400", () =>
-{
-    throw new InvalidOperationException("La operación solicitada no es válida.");
-});
-
-// Endpoint de prueba: error 500
-app.MapGet("/prueba-error/500", () =>
-{
-    throw new Exception("Error interno de prueba.");
-});
-
-app.MapGet("/prueba-di", (IClienteService clienteService) =>
-{
-    var cliente = new Cliente
-    {
-        Nombre = "Cliente de prueba",
-        DocumentoIdentidad = "12345678",
-        Email = "prueba@nexohogar.com",
-        Telefono = "600123456",
-        Direccion = "Huelva"
-    };
-
-    clienteService.Agregar(cliente);
-
-    return Results.Ok(clienteService.ObtenerTodos());
-});
-
-app.MapGet("/prueba-ciclos-vida", (
-    TransientOperation transient1,
-    TransientOperation transient2,
-    ScopedOperation scoped1,
-    ScopedOperation scoped2,
-    SingletonOperation singleton1,
-    SingletonOperation singleton2) =>
-{
-    return Results.Ok(new
-    {
-        Transient = new
-        {
-            Instancia1 = transient1.OperationId,
-            Instancia2 = transient2.OperationId,
-            SonIguales = transient1.OperationId == transient2.OperationId
-        },
-
-        Scoped = new
-        {
-            Instancia1 = scoped1.OperationId,
-            Instancia2 = scoped2.OperationId,
-            SonIguales = scoped1.OperationId == scoped2.OperationId
-        },
-
-        Singleton = new
-        {
-            Instancia1 = singleton1.OperationId,
-            Instancia2 = singleton2.OperationId,
-            SonIguales = singleton1.OperationId == singleton2.OperationId
-        }
-    });
-});
-
-app.MapGet("/health", () =>
-{
-    return Results.Ok(new
-    {
-        status = "OK",
-        project = "NexoHogar"
-    });
-});
+// Endpoints
+app.MapGet("/health", () => Results.Ok(new { status = "OK", project = "NexoHogar" }));
 
 app.Run();
-
-
-
-record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
-{
-    public int TemperatureF => 32 + (int)(TemperatureC / 0.5556);
-}

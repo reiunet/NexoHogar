@@ -3,27 +3,19 @@ using Core.Domain.Entities;
 
 namespace Core.Application.Services;
 
-public class ClienteService : IClienteService
+public class ClienteService : IClienteRepository
 {
-    private readonly IClienteRepository _clienteRepository;
+    private static readonly List<Cliente> _clientes = new();
 
-    public ClienteService(IClienteRepository clienteRepository)
-    {
-        _clienteRepository = clienteRepository;
-    }
+    public IEnumerable<Cliente> ObtenerTodos() => _clientes.Where(c => !c.IsDeleted); // Filtro lógico
 
-    public IEnumerable<Cliente> ObtenerTodos()
-    {
-        return _clienteRepository.ObtenerTodos();
-    }
+    public Cliente? ObtenerPorId(Guid id) => _clientes.FirstOrDefault(c => c.Id == id && !c.IsDeleted);
 
-    public Cliente? ObtenerPorId(Guid id)
-    {
-        return _clienteRepository.ObtenerPorId(id);
-    }
+    public void Agregar(Cliente cliente) => _clientes.Add(cliente);
 
-    public void Agregar(Cliente cliente)
+    public void Eliminar(Cliente cliente) //Soft
     {
-        _clienteRepository.Agregar(cliente);
+        cliente.IsDeleted = true;
+        cliente.DeletedAt = DateTime.UtcNow;
     }
 }
