@@ -12,12 +12,16 @@ public class NexoHogarDbContext : DbContext
     public DbSet<Tecnico> Tecnicos { get; set; }
     public DbSet<Cuadrilla> Cuadrillas { get; set; }
     public DbSet<OrdenServicio> OrdenesServicio { get; set; }
+    
+    // Nuevos DbSets
+    public DbSet<Material> Materiales { get; set; }
+    public DbSet<Herramienta> Herramientas { get; set; }
+    public DbSet<ConsumoOrden> ConsumosOrden { get; set; }
+    public DbSet<CuadrillaTecnico> CuadrillaTecnicos { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
-
-        // Configuraciones
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(NexoHogarDbContext).Assembly);
     }
 }

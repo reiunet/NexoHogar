@@ -68,7 +68,7 @@ namespace Infrastructure.Migrations
                         new
                         {
                             Id = new Guid("a1000001-0000-4000-8000-000000000001"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Direccion = "Av. España, Barrio Obrero, San Cristóbal, Táchira",
                             Identificacion = "V-18456789",
                             IsDeleted = false,
@@ -77,7 +77,7 @@ namespace Infrastructure.Migrations
                         new
                         {
                             Id = new Guid("a1000001-0000-4000-8000-000000000002"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Direccion = "Pueblo Nuevo, Calle 14, San Cristóbal, Táchira",
                             Identificacion = "V-21345678",
                             IsDeleted = false,
@@ -86,7 +86,7 @@ namespace Infrastructure.Migrations
                         new
                         {
                             Id = new Guid("a1000001-0000-4000-8000-000000000003"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Direccion = "Zona Industrial de Paramillo, San Cristóbal, Táchira",
                             Identificacion = "J-40123456-7",
                             IsDeleted = false,
@@ -95,7 +95,7 @@ namespace Infrastructure.Migrations
                         new
                         {
                             Id = new Guid("a1000001-0000-4000-8000-000000000004"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Direccion = "Av. 19 de Abril, San Cristóbal, Táchira",
                             Identificacion = "J-29876543-2",
                             IsDeleted = false,
@@ -104,7 +104,7 @@ namespace Infrastructure.Migrations
                         new
                         {
                             Id = new Guid("a1000001-0000-4000-8000-000000000005"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Direccion = "Urbanización Mérida, La Concordia, San Cristóbal, Táchira",
                             Identificacion = "V-16789432",
                             IsDeleted = false,
@@ -163,9 +163,9 @@ namespace Infrastructure.Migrations
                             Id = new Guid("b2000001-0000-4000-8000-000000000001"),
                             BudgetAmount = 12500.00m,
                             ClienteId = new Guid("a1000001-0000-4000-8000-000000000001"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
-                            FechaFin = new DateTime(2026, 12, 31, 0, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicio = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 12, 31, 0, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroContrato = "CONT-2026-001"
                         },
@@ -174,9 +174,9 @@ namespace Infrastructure.Migrations
                             Id = new Guid("b2000001-0000-4000-8000-000000000002"),
                             BudgetAmount = 28500.00m,
                             ClienteId = new Guid("a1000001-0000-4000-8000-000000000003"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
-                            FechaFin = new DateTime(2026, 12, 20, 0, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicio = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 12, 20, 0, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroContrato = "CONT-2026-002"
                         },
@@ -185,9 +185,9 @@ namespace Infrastructure.Migrations
                             Id = new Guid("b2000001-0000-4000-8000-000000000003"),
                             BudgetAmount = 8500.00m,
                             ClienteId = new Guid("a1000001-0000-4000-8000-000000000004"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
-                            FechaFin = new DateTime(2027, 6, 1, 0, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicio = new DateTime(2026, 6, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2027, 6, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 6, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroContrato = "CONT-2026-003"
                         });
@@ -232,7 +232,7 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("d4000001-0000-4000-8000-000000000001"),
                             Codigo = "CUA-001",
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             Responsable = "Luis Alberto Gómez"
                         },
@@ -240,7 +240,7 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("d4000001-0000-4000-8000-000000000002"),
                             Codigo = "CUA-002",
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             Responsable = "Pedro José Castillo"
                         });
@@ -301,10 +301,10 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("e5000001-0000-4000-8000-000000000001"),
                             ContratoId = new Guid("b2000001-0000-4000-8000-000000000001"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Estado = "Pendiente",
-                            FechaFinProgramada = new DateTime(2026, 12, 10, 12, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicioProgramada = new DateTime(2026, 12, 10, 8, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFinProgramada = new DateTime(2026, 12, 10, 12, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 10, 8, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroOrden = "OS-2026-001"
                         },
@@ -312,11 +312,11 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("e5000001-0000-4000-8000-000000000002"),
                             ContratoId = new Guid("b2000001-0000-4000-8000-000000000002"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
                             Estado = "En ejecución",
-                            FechaFinProgramada = new DateTime(2026, 12, 5, 16, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicioProgramada = new DateTime(2026, 12, 5, 8, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFinProgramada = new DateTime(2026, 12, 5, 16, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 5, 8, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroOrden = "OS-2026-002"
                         },
@@ -324,11 +324,11 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("e5000001-0000-4000-8000-000000000003"),
                             ContratoId = new Guid("b2000001-0000-4000-8000-000000000003"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
                             Estado = "Finalizada",
-                            FechaFinProgramada = new DateTime(2026, 11, 20, 14, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicioProgramada = new DateTime(2026, 11, 20, 8, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFinProgramada = new DateTime(2026, 11, 20, 14, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 11, 20, 8, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroOrden = "OS-2026-003"
                         },
@@ -336,11 +336,11 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("e5000001-0000-4000-8000-000000000004"),
                             ContratoId = new Guid("b2000001-0000-4000-8000-000000000001"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
                             Estado = "Pendiente",
-                            FechaFinProgramada = new DateTime(2026, 12, 6, 16, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicioProgramada = new DateTime(2026, 12, 6, 8, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFinProgramada = new DateTime(2026, 12, 6, 16, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 6, 8, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroOrden = "OS-2026-004"
                         },
@@ -348,11 +348,11 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("e5000001-0000-4000-8000-000000000005"),
                             ContratoId = new Guid("b2000001-0000-4000-8000-000000000002"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
                             Estado = "Asignada",
-                            FechaFinProgramada = new DateTime(2026, 12, 7, 16, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicioProgramada = new DateTime(2026, 12, 7, 8, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFinProgramada = new DateTime(2026, 12, 7, 16, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 7, 8, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroOrden = "OS-2026-005"
                         },
@@ -360,11 +360,11 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("e5000001-0000-4000-8000-000000000006"),
                             ContratoId = new Guid("b2000001-0000-4000-8000-000000000003"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
                             Estado = "Asignada",
-                            FechaFinProgramada = new DateTime(2026, 12, 8, 16, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicioProgramada = new DateTime(2026, 12, 8, 8, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFinProgramada = new DateTime(2026, 12, 8, 16, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 8, 8, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroOrden = "OS-2026-006"
                         },
@@ -372,11 +372,11 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("e5000001-0000-4000-8000-000000000007"),
                             ContratoId = new Guid("b2000001-0000-4000-8000-000000000001"),
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
                             Estado = "En ejecución",
-                            FechaFinProgramada = new DateTime(2026, 12, 9, 16, 0, 0, 0, DateTimeKind.Utc),
-                            FechaInicioProgramada = new DateTime(2026, 12, 9, 8, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFinProgramada = new DateTime(2026, 12, 9, 16, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 9, 8, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroOrden = "OS-2026-007"
                         });
@@ -426,7 +426,7 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("c3000001-0000-4000-8000-000000000001"),
                             Codigo = "TEC-001",
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Especialidad = "Climatización",
                             IsDeleted = false,
                             Nombre = "Luis Alberto Gómez"
@@ -435,7 +435,7 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("c3000001-0000-4000-8000-000000000002"),
                             Codigo = "TEC-002",
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Especialidad = "Plomería",
                             IsDeleted = false,
                             Nombre = "Pedro José Castillo"
@@ -444,7 +444,7 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("c3000001-0000-4000-8000-000000000003"),
                             Codigo = "TEC-003",
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Especialidad = "Electricidad",
                             IsDeleted = false,
                             Nombre = "Andrés Felipe Morales"
@@ -453,7 +453,7 @@ namespace Infrastructure.Migrations
                         {
                             Id = new Guid("c3000001-0000-4000-8000-000000000004"),
                             Codigo = "TEC-004",
-                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, 0, DateTimeKind.Utc),
                             Especialidad = "Mantenimiento general",
                             IsDeleted = false,
                             Nombre = "Miguel Ángel Rojas"

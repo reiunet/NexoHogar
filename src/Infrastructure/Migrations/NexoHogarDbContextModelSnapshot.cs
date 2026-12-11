@@ -106,7 +106,182 @@ namespace Infrastructure.Migrations
                             Identificacion = "V-16789432",
                             IsDeleted = false,
                             Nombre = "José Antonio Hernández"
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000006"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Barrio Obrero, San Cristóbal, Táchira",
+                            Identificacion = "V-20567891",
+                            IsDeleted = false,
+                            Nombre = "Ana Lucía Contreras"
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000007"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "La Guayana, San Cristóbal, Táchira",
+                            Identificacion = "J-41234567-8",
+                            IsDeleted = false,
+                            Nombre = "Conjunto Residencial La Colina C.A."
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000008"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Pirineos, San Cristóbal, Táchira",
+                            Identificacion = "V-19876543",
+                            IsDeleted = false,
+                            Nombre = "Roberto Enrique Molina"
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000009"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Av. Libertador, San Cristóbal, Táchira",
+                            Identificacion = "J-30987654-1",
+                            IsDeleted = false,
+                            Nombre = "Comercializadora Andina C.A."
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000010"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Las Acacias, San Cristóbal, Táchira",
+                            Identificacion = "V-22334455",
+                            IsDeleted = false,
+                            Nombre = "Daniela Sofía Rincón"
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000011"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Centro, San Cristóbal, Táchira",
+                            Identificacion = "J-40112233-4",
+                            IsDeleted = false,
+                            Nombre = "Edificio Torre Centro C.A."
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000012"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "La Concordia, San Cristóbal, Táchira",
+                            Identificacion = "V-17654321",
+                            IsDeleted = false,
+                            Nombre = "Francisco Javier Méndez"
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000013"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Pueblo Nuevo, San Cristóbal, Táchira",
+                            Identificacion = "J-39887766-5",
+                            IsDeleted = false,
+                            Nombre = "Residencias Parque Real C.A."
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000014"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Barrio Sucre, San Cristóbal, Táchira",
+                            Identificacion = "V-21445566",
+                            IsDeleted = false,
+                            Nombre = "Gabriela Alejandra Suárez"
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000015"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Av. 19 de Abril, San Cristóbal, Táchira",
+                            Identificacion = "J-41556677-8",
+                            IsDeleted = false,
+                            Nombre = "Servicios Médicos del Táchira C.A."
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000016"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Pirineos II, San Cristóbal, Táchira",
+                            Identificacion = "V-18991234",
+                            IsDeleted = false,
+                            Nombre = "Manuel Antonio Paredes"
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000017"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "La Guayana, San Cristóbal, Táchira",
+                            Identificacion = "J-40223344-5",
+                            IsDeleted = false,
+                            Nombre = "Condominio Los Naranjos C.A."
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000018"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Paramillo, San Cristóbal, Táchira",
+                            Identificacion = "V-23112233",
+                            IsDeleted = false,
+                            Nombre = "Valentina Carolina Duarte"
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000019"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Centro, San Cristóbal, Táchira",
+                            Identificacion = "J-38776655-2",
+                            IsDeleted = false,
+                            Nombre = "Panadería La Estación C.A."
+                        },
+                        new
+                        {
+                            Id = new Guid("a1000001-0000-4000-8000-000000000020"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Direccion = "Urbanización Mérida, San Cristóbal, Táchira",
+                            Identificacion = "V-20119988",
+                            IsDeleted = false,
+                            Nombre = "Andrés Felipe Cáceres"
                         });
+                });
+
+            modelBuilder.Entity("Core.Domain.Entities.ConsumoOrden", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<int>("Cantidad")
+                        .HasColumnType("integer");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime?>("DeletedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("boolean");
+
+                    b.Property<DateTime?>("LastModifiedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<Guid>("MaterialId")
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("OrdenServicioId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("Subtotal")
+                        .HasPrecision(18, 2)
+                        .HasColumnType("numeric(18,2)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("MaterialId");
+
+                    b.HasIndex("OrdenServicioId");
+
+                    b.ToTable("ConsumosOrden", (string)null);
                 });
 
             modelBuilder.Entity("Core.Domain.Entities.Contrato", b =>
@@ -187,6 +362,358 @@ namespace Infrastructure.Migrations
                             FechaInicio = new DateTime(2026, 6, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroContrato = "CONT-2026-003"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000004"),
+                            BudgetAmount = 7352.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000004"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 3, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 9, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-004"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000005"),
+                            BudgetAmount = 8065.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000005"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 5, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 11, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-005"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000006"),
+                            BudgetAmount = 8778.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000006"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-006"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000007"),
+                            BudgetAmount = 9491.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000007"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2024, 9, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 3, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-007"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000008"),
+                            BudgetAmount = 10204.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000008"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2024, 11, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 5, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-008"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000009"),
+                            BudgetAmount = 10917.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000009"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 7, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 7, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-009"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000010"),
+                            BudgetAmount = 11630.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000010"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 3, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 9, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-010"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000011"),
+                            BudgetAmount = 12343.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000011"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 5, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 11, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-011"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000012"),
+                            BudgetAmount = 13056.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000012"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-012"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000013"),
+                            BudgetAmount = 13769.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000013"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2024, 9, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 3, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-013"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000014"),
+                            BudgetAmount = 14482.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000014"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2024, 11, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 5, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-014"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000015"),
+                            BudgetAmount = 15195.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000015"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 7, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2024, 7, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2024-015"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000016"),
+                            BudgetAmount = 15908.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000016"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 3, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 9, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-016"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000017"),
+                            BudgetAmount = 16621.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000017"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 5, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 11, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-017"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000018"),
+                            BudgetAmount = 17334.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000018"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 1, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-018"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000019"),
+                            BudgetAmount = 18047.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000019"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 9, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-019"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000020"),
+                            BudgetAmount = 18760.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000020"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 11, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 5, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-020"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000021"),
+                            BudgetAmount = 19473.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000001"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 7, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 7, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-021"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000022"),
+                            BudgetAmount = 20186.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000002"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 3, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 9, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-022"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000023"),
+                            BudgetAmount = 20899.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000003"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 5, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 11, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-023"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000024"),
+                            BudgetAmount = 21612.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000004"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 1, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-024"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000025"),
+                            BudgetAmount = 22325.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000005"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 9, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-025"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000026"),
+                            BudgetAmount = 23038.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000006"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2025, 11, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 5, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-026"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000027"),
+                            BudgetAmount = 23751.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000007"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 7, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 7, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-027"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000028"),
+                            BudgetAmount = 24464.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000008"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 3, 28, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 9, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-028"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000029"),
+                            BudgetAmount = 33593.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000009"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2027, 11, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 7, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2026-029"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000030"),
+                            BudgetAmount = 34510.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000010"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2027, 6, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 3, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2026-030"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000031"),
+                            BudgetAmount = 7427.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000011"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2027, 7, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 4, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2026-031"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000032"),
+                            BudgetAmount = 8344.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000012"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2027, 8, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 5, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2026-032"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000033"),
+                            BudgetAmount = 14500.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000007"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 12, 18, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2026-033"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000034"),
+                            BudgetAmount = 9200.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000012"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2026, 11, 30, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2025-034"
+                        },
+                        new
+                        {
+                            Id = new Guid("b2000001-0000-4000-8000-000000000035"),
+                            BudgetAmount = 19800.00m,
+                            ClienteId = new Guid("a1000001-0000-4000-8000-000000000015"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaFin = new DateTime(2027, 1, 10, 0, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicio = new DateTime(2026, 2, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroContrato = "CONT-2026-035"
                         });
                 });
 
@@ -240,7 +767,135 @@ namespace Infrastructure.Migrations
                             CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             Responsable = "Pedro José Castillo"
+                        },
+                        new
+                        {
+                            Id = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Codigo = "CUA-003",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            Responsable = "Andrés Felipe Morales"
                         });
+                });
+
+            modelBuilder.Entity("Core.Domain.Entities.CuadrillaTecnico", b =>
+                {
+                    b.Property<Guid>("CuadrillaId")
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("TecnicoId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("CuadrillaId", "TecnicoId");
+
+                    b.HasIndex("TecnicoId");
+
+                    b.ToTable("CuadrillaTecnicos", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            TecnicoId = new Guid("c3000001-0000-4000-8000-000000000001")
+                        },
+                        new
+                        {
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            TecnicoId = new Guid("c3000001-0000-4000-8000-000000000002")
+                        },
+                        new
+                        {
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            TecnicoId = new Guid("c3000001-0000-4000-8000-000000000003")
+                        },
+                        new
+                        {
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            TecnicoId = new Guid("c3000001-0000-4000-8000-000000000004")
+                        });
+                });
+
+            modelBuilder.Entity("Core.Domain.Entities.Herramienta", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Codigo")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("character varying(20)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime?>("DeletedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Estado")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("boolean");
+
+                    b.Property<DateTime?>("LastModifiedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Nombre")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("character varying(150)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Codigo")
+                        .IsUnique();
+
+                    b.ToTable("Herramientas", (string)null);
+                });
+
+            modelBuilder.Entity("Core.Domain.Entities.Material", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Codigo")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("character varying(20)");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime?>("DeletedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<bool>("IsDeleted")
+                        .HasColumnType("boolean");
+
+                    b.Property<DateTime?>("LastModifiedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Nombre")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("character varying(150)");
+
+                    b.Property<decimal>("PrecioUnitario")
+                        .HasPrecision(18, 2)
+                        .HasColumnType("numeric(18,2)");
+
+                    b.Property<int>("Stock")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Codigo")
+                        .IsUnique();
+
+                    b.ToTable("Materiales", (string)null);
                 });
 
             modelBuilder.Entity("Core.Domain.Entities.OrdenServicio", b =>
@@ -376,6 +1031,695 @@ namespace Infrastructure.Migrations
                             FechaInicioProgramada = new DateTime(2026, 12, 9, 8, 0, 0, 0, DateTimeKind.Utc),
                             IsDeleted = false,
                             NumeroOrden = "OS-2026-007"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000008"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000002"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Asignada",
+                            FechaFinProgramada = new DateTime(2026, 12, 14, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 12, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-008"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000009"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000002"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Asignada",
+                            FechaFinProgramada = new DateTime(2026, 12, 15, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 13, 10, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-009"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000010"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000006"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 5, 11, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 5, 11, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-010"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000011"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000007"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 6, 2, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 6, 2, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-011"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000012"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000008"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 8, 26, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 8, 26, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-012"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000013"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000009"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 3, 19, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 3, 19, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-013"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000014"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000010"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 2, 9, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 2, 9, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-014"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000015"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000011"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 11, 24, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 11, 24, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-015"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000016"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000012"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 3, 28, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 3, 28, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-016"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000017"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000013"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 5, 10, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 5, 10, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-017"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000018"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000014"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 8, 2, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 8, 2, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-018"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000019"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000015"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 2, 3, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 2, 3, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-019"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000020"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000016"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2026, 1, 17, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 1, 17, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-020"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000021"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000017"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2026, 4, 11, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 4, 11, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-021"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000022"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000018"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 2, 13, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 2, 13, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-022"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000023"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000019"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 4, 16, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 4, 16, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-023"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000024"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000020"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 7, 10, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 7, 10, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-024"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000025"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000021"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 12, 22, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 12, 22, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-025"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000026"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000022"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 12, 25, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 12, 25, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-026"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000027"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000023"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2026, 3, 19, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 3, 19, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-027"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000028"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000024"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 11, 1, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 11, 1, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-028"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000029"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000025"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 3, 24, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 3, 24, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-029"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000030"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000026"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 6, 16, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 6, 16, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-030"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000031"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000027"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 11, 8, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 11, 8, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-031"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000032"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000028"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 12, 2, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 12, 2, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-032"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000033"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000004"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 12, 25, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 12, 25, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-033"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000034"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000005"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 3, 19, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 3, 19, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-034"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000035"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000006"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 11, 1, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 11, 1, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-035"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000036"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000007"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 3, 24, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 3, 24, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-036"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000037"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000008"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 6, 16, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 6, 16, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-037"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000038"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000009"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 11, 8, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 11, 8, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-038"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000039"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000010"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 12, 2, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 12, 2, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-039"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000040"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000011"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 2, 24, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 2, 24, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-040"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000041"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000012"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 9, 19, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 9, 19, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-041"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000042"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000013"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 8, 12, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 8, 12, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-042"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000043"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000014"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 5, 24, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 5, 24, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-043"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000044"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000015"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2024, 9, 26, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2024, 9, 26, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-044"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000045"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000016"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 11, 9, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 11, 9, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-045"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000046"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000017"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2026, 2, 1, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 2, 1, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-046"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000047"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000018"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 8, 6, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 8, 6, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-047"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000048"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000019"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 7, 19, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 7, 19, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-048"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000049"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000020"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 10, 12, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 10, 12, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-049"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000050"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000021"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Finalizada",
+                            FechaFinProgramada = new DateTime(2025, 8, 13, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2025, 8, 13, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-050"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000051"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000001"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Asignada",
+                            FechaFinProgramada = new DateTime(2026, 12, 11, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 11, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-051"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000052"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000003"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "Asignada",
+                            FechaFinProgramada = new DateTime(2026, 12, 12, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 12, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-052"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000053"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000029"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "Asignada",
+                            FechaFinProgramada = new DateTime(2026, 12, 13, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 13, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-053"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000054"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000030"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "Asignada",
+                            FechaFinProgramada = new DateTime(2026, 12, 14, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 14, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-054"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000055"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000031"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "En ejecución",
+                            FechaFinProgramada = new DateTime(2026, 12, 15, 12, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 15, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-055"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000056"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000032"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000003"),
+                            Estado = "En ejecución",
+                            FechaFinProgramada = new DateTime(2026, 12, 16, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 16, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-056"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000057"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000033"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000001"),
+                            Estado = "En ejecución",
+                            FechaFinProgramada = new DateTime(2026, 12, 17, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 17, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-057"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000058"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000035"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            CuadrillaId = new Guid("d4000001-0000-4000-8000-000000000002"),
+                            Estado = "En ejecución",
+                            FechaFinProgramada = new DateTime(2026, 12, 18, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 18, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-058"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000059"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000001"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Estado = "Pendiente",
+                            FechaFinProgramada = new DateTime(2026, 12, 18, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 18, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-059"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000060"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000003"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Estado = "Pendiente",
+                            FechaFinProgramada = new DateTime(2026, 12, 18, 12, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 18, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-060"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000061"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000029"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Estado = "Pendiente",
+                            FechaFinProgramada = new DateTime(2026, 12, 18, 13, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 18, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-061"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000062"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000030"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Estado = "Pendiente",
+                            FechaFinProgramada = new DateTime(2026, 12, 18, 14, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 18, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-062"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000063"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000031"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Estado = "Pendiente",
+                            FechaFinProgramada = new DateTime(2026, 12, 18, 15, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 18, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-063"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000064"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000032"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Estado = "Cancelada",
+                            FechaFinProgramada = new DateTime(2026, 12, 18, 16, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 18, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-064"
+                        },
+                        new
+                        {
+                            Id = new Guid("e5000002-0000-4000-8000-000000000065"),
+                            ContratoId = new Guid("b2000001-0000-4000-8000-000000000033"),
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Estado = "Cancelada",
+                            FechaFinProgramada = new DateTime(2026, 12, 18, 12, 0, 0, 0, DateTimeKind.Utc),
+                            FechaInicioProgramada = new DateTime(2026, 12, 18, 8, 0, 0, 0, DateTimeKind.Utc),
+                            IsDeleted = false,
+                            NumeroOrden = "OS-2026-065"
                         });
                 });
 
@@ -454,7 +1798,80 @@ namespace Infrastructure.Migrations
                             Especialidad = "Mantenimiento general",
                             IsDeleted = false,
                             Nombre = "Miguel Ángel Rojas"
+                        },
+                        new
+                        {
+                            Id = new Guid("c3000001-0000-4000-8000-000000000005"),
+                            Codigo = "TEC-005",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Especialidad = "Electricidad",
+                            IsDeleted = false,
+                            Nombre = "Daniel Enrique Vargas"
+                        },
+                        new
+                        {
+                            Id = new Guid("c3000001-0000-4000-8000-000000000006"),
+                            Codigo = "TEC-006",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Especialidad = "Plomería",
+                            IsDeleted = false,
+                            Nombre = "José Manuel Cárdenas"
+                        },
+                        new
+                        {
+                            Id = new Guid("c3000001-0000-4000-8000-000000000007"),
+                            Codigo = "TEC-007",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Especialidad = "Climatización",
+                            IsDeleted = false,
+                            Nombre = "Ricardo Antonio Pérez"
+                        },
+                        new
+                        {
+                            Id = new Guid("c3000001-0000-4000-8000-000000000008"),
+                            Codigo = "TEC-008",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Especialidad = "Refrigeración",
+                            IsDeleted = false,
+                            Nombre = "Samuel David Rangel"
+                        },
+                        new
+                        {
+                            Id = new Guid("c3000001-0000-4000-8000-000000000009"),
+                            Codigo = "TEC-009",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Especialidad = "Mantenimiento general",
+                            IsDeleted = false,
+                            Nombre = "Carlos Andrés Medina"
+                        },
+                        new
+                        {
+                            Id = new Guid("c3000001-0000-4000-8000-000000000010"),
+                            Codigo = "TEC-010",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Especialidad = "Electricidad",
+                            IsDeleted = false,
+                            Nombre = "Javier Alejandro Torres"
                         });
+                });
+
+            modelBuilder.Entity("Core.Domain.Entities.ConsumoOrden", b =>
+                {
+                    b.HasOne("Core.Domain.Entities.Material", "Material")
+                        .WithMany("Consumos")
+                        .HasForeignKey("MaterialId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("Core.Domain.Entities.OrdenServicio", "OrdenServicio")
+                        .WithMany()
+                        .HasForeignKey("OrdenServicioId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Material");
+
+                    b.Navigation("OrdenServicio");
                 });
 
             modelBuilder.Entity("Core.Domain.Entities.Contrato", b =>
@@ -466,6 +1883,25 @@ namespace Infrastructure.Migrations
                         .IsRequired();
 
                     b.Navigation("Cliente");
+                });
+
+            modelBuilder.Entity("Core.Domain.Entities.CuadrillaTecnico", b =>
+                {
+                    b.HasOne("Core.Domain.Entities.Cuadrilla", "Cuadrilla")
+                        .WithMany("Tecnicos")
+                        .HasForeignKey("CuadrillaId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("Core.Domain.Entities.Tecnico", "Tecnico")
+                        .WithMany()
+                        .HasForeignKey("TecnicoId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Cuadrilla");
+
+                    b.Navigation("Tecnico");
                 });
 
             modelBuilder.Entity("Core.Domain.Entities.OrdenServicio", b =>
@@ -489,6 +1925,16 @@ namespace Infrastructure.Migrations
             modelBuilder.Entity("Core.Domain.Entities.Cliente", b =>
                 {
                     b.Navigation("Contratos");
+                });
+
+            modelBuilder.Entity("Core.Domain.Entities.Cuadrilla", b =>
+                {
+                    b.Navigation("Tecnicos");
+                });
+
+            modelBuilder.Entity("Core.Domain.Entities.Material", b =>
+                {
+                    b.Navigation("Consumos");
                 });
 #pragma warning restore 612, 618
         }
