@@ -84,7 +84,55 @@ builder.Services
 
             ClockSkew = TimeSpan.Zero
         };
+
+        //Manejo de errores 401 y 403 en formato RFC 7807
+        options.Events = new JwtBearerEvents
+        {
+            OnChallenge = async context =>
+            {
+                context.HandleResponse();
+                context.Response.StatusCode = 401;
+                context.Response.ContentType = "application/problem+json";
+
+                var problemDetails = new
+                {
+                    type = "https://httpstatuses.com/401",
+                    title = "No Autorizado",
+                    status = 401,
+                    detail = "Debe iniciar sesión para acceder a este recurso.",
+                    instance = context.Request.Path.Value,
+                    traceId = context.HttpContext.TraceIdentifier
+                };
+
+                await context.Response.WriteAsJsonAsync(problemDetails);
+            },
+            OnForbidden = async context =>
+            {
+                context.Response.StatusCode = 403;
+                context.Response.ContentType = "application/problem+json";
+
+                var problemDetails = new
+                {
+                    type = "https://httpstatuses.com/403",
+                    title = "Prohibido",
+                    status = 403,
+                    detail = "No tiene los permisos necesarios para realizar esta acción.",
+                    instance = context.Request.Path.Value,
+                    traceId = context.HttpContext.TraceIdentifier
+                };
+
+                await context.Response.WriteAsJsonAsync(problemDetails);
+            }
+        };
     });
+
+builder.Services.AddCors(options => {
+    options.AddPolicy("AllowReact", builder => {
+        builder.WithOrigins("http://localhost:5173")
+               .AllowAnyMethod()
+               .AllowAnyHeader();
+    });
+});
 
 var app = builder.Build();
 
@@ -108,6 +156,8 @@ if (app.Environment.IsDevelopment())
 app.UseMiddleware<ExceptionMiddleware>();
 
 app.UseHttpsRedirection();
+
+app.UseCors("AllowReact");
 
 app.UseAuthentication();
 app.UseAuthorization();
