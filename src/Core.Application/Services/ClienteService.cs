@@ -5,13 +5,17 @@ namespace Core.Application.Services;
 
 public class ClienteService : IClienteRepository
 {
-    // Dummy DB con lista en memoria
     private static readonly List<Cliente> _clientes = new();
 
-    public IEnumerable<Cliente> ObtenerTodos() => _clientes;
+    public IEnumerable<Cliente> ObtenerTodos() => _clientes.Where(c => !c.IsDeleted); // Filtro lógico
 
-    public void Agregar(Cliente cliente)
+    public Cliente? ObtenerPorId(Guid id) => _clientes.FirstOrDefault(c => c.Id == id && !c.IsDeleted);
+
+    public void Agregar(Cliente cliente) => _clientes.Add(cliente);
+
+    public void Eliminar(Cliente cliente) //Soft
     {
-        _clientes.Add(cliente);
+        cliente.IsDeleted = true;
+        cliente.DeletedAt = DateTime.UtcNow;
     }
 }
