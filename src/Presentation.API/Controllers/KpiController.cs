@@ -1,10 +1,13 @@
+
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 using Core.Application.Services;
 
 namespace Presentation.API.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
+[Authorize]
 public class KpiController : ControllerBase
 {
     private readonly KpiService _kpiService;
@@ -14,15 +17,44 @@ public class KpiController : ControllerBase
         _kpiService = kpiService;
     }
 
+    // Admin y Employee pueden consultar contratos por vencer.
     [HttpGet("contratos-por-vencer")]
-    public IActionResult ContratosPorVencer() => Ok(new { total = _kpiService.ContratosProximosAVencer() });
+    [Authorize(Roles = "Admin,Employee")]
+    public IActionResult ContratosPorVencer()
+    {
+        return Ok(new
+        {
+            total = _kpiService.ContratosProximosAVencer()
+        });
+    }
 
+    // Admin y Employee pueden consultar ocupación.
     [HttpGet("ocupacion-cuadrillas")]
-    public IActionResult OcupacionCuadrillas() => Ok(new { porcentaje = _kpiService.OcupacionCuadrillas() });
+    [Authorize(Roles = "Admin,Employee")]
+    public IActionResult OcupacionCuadrillas()
+    {
+        return Ok(new
+        {
+            porcentaje = _kpiService.OcupacionCuadrillas()
+        });
+    }
 
+    // Admin y Employee pueden consultar costos.
     [HttpGet("costo-materiales")]
-    public IActionResult CostoMateriales() => Ok(_kpiService.CostoMaterialesPorOrden());
+    [Authorize(Roles = "Admin,Employee")]
+    public IActionResult CostoMateriales()
+    {
+        return Ok(_kpiService.CostoMaterialesPorOrden());
+    }
 
+    // Admin y Employee pueden consultar cumplimiento.
     [HttpGet("cumplimiento-ordenes")]
-    public IActionResult CumplimientoOrdenes() => Ok(new { porcentaje = _kpiService.CumplimientoOrdenes() });
+    [Authorize(Roles = "Admin,Employee")]
+    public IActionResult CumplimientoOrdenes()
+    {
+        return Ok(new
+        {
+            porcentaje = _kpiService.CumplimientoOrdenes()
+        });
+    }
 }

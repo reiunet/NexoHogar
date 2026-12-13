@@ -30,6 +30,13 @@ public class HerramientaRepository : IHerramientaRepository
         _context.SaveChanges();
     }
 
+    public void Actualizar(Herramienta herramienta)
+   {
+    _context.Herramientas.Update(herramienta);
+    _context.SaveChanges();
+   }
+
+
     public void Eliminar(Herramienta herramienta)
     {
         herramienta.IsDeleted = true;

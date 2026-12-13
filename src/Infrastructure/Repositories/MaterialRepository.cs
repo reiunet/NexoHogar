@@ -30,6 +30,11 @@ public class MaterialRepository : IMaterialRepository
         _context.SaveChanges();
     }
 
+    public void Actualizar(Material material)
+    {
+    _context.Materiales.Update(material);
+    _context.SaveChanges();
+    }
     public void Eliminar(Material material)
     {
         material.IsDeleted = true;

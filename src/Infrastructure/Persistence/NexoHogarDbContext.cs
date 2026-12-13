@@ -19,6 +19,11 @@ public class NexoHogarDbContext : DbContext
     public DbSet<ConsumoOrden> ConsumosOrden { get; set; }
     public DbSet<CuadrillaTecnico> CuadrillaTecnicos { get; set; }
 
+
+    //fase de seguridad - fase 3
+
+    public DbSet<Usuario> Usuarios { get; set; }
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
