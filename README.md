@@ -1,125 +1,130 @@
-# NexoHogar – Fase 1
+# NexoHogar
 
-Proyecto desarrollado para la asignatura Desarrollo de Aplicaciones Web de la Universidad Nacional Experimental del Táchira (UNET).
+Proyecto desarrollado para la asignatura **Desarrollo de Aplicaciones Web** de la Universidad Nacional Experimental del Táchira (UNET).
 
-NexoHogar es una aplicación web para gestionar los servicios técnicos del hogar, principalmente en las áreas de climatización, plomería y electricidad. El sistema contempla la gestión de clientes, contratos, técnicos, cuadrillas y órdenes de servicio.
+NexoHogar es una aplicación web corporativa diseñada para gestionar los servicios técnicos del hogar, enfocándose en las áreas de climatización, plomería y electricidad. El sistema centraliza la administración de clientes, contratos, técnicos, cuadrillas, inventario de materiales y la ejecución de órdenes de servicio, garantizando la trazabilidad operativa.
 
-En esta primera fase se desarrolló la estructura inicial del proyecto utilizando .NET 10 y una arquitectura Onion.
+## Arquitectura y Fases de Desarrollo
+
+El proyecto se construyó utilizando **.NET 10**, siguiendo los principios de **Onion Architecture (Clean Architecture)** y el estándar de errores **RFC 7807**.
+
+El desarrollo se dividió en las siguientes fases progresivas:
+
+- **Fase 1 y 2 (Dominio y Persistencia):** Configuración de las cuatro capas y la estructura inicial del Middleware. Posteriormente, se implementó la persistencia real con **PostgreSQL 15** y **Entity Framework Core 10**, aplicando Fluent API, Borrado Lógico (Soft Delete), ampliación del modelo con inventario (`Material`, `Herramienta`) y la lógica de negocio para validación de stock y KPIs.
+- **Fase 3 (Seguridad y Frontend):** Implementación de seguridad Stateless con **JWT**, encriptación de contraseñas (PBKDF2) y Control de Acceso Basado en Roles (RBAC: Admin y Employee). Se habilitaron políticas CORS y se desarrolló la interfaz visual utilizando **React 18 + Tailwind CSS**, creando las vistas de Login y un Dashboard que consume los KPIs en tiempo real, adaptándose dinámicamente al rol del usuario.
+
+---
 
 ## Tecnologías utilizadas
 
-- .NET 10
-- C# 14
-- ASP.NET Core Web API
-- Git y GitHub
-- Postman para realizar pruebas.
+- **Backend:** .NET 10, C# 14, ASP.NET Core Web API.
+- **Persistencia:** PostgreSQL 15, Entity Framework Core 10 (Code-First).
+- **Seguridad:** JWT (JSON Web Tokens), PBKDF2, FluentValidation.
+- **Frontend:** React 18, Vite, Tailwind CSS, Axios.
+- **Control de versiones:** Git y GitHub.
+- **Pruebas de API:** Postman / cURL.
 
 ## Estructura del proyecto
 
-El proyecto está dividido en cuatro capas:
+El proyecto está desacoplado en cuatro capas para el backend y una carpeta independiente para el frontend:
 
 ```text
 NexoHogar/
 │
-├── src/
-│   ├── Core.Domain/
-│   ├── Core.Application/
-│   ├── Infrastructure/
-│   └── Presentation.API/
+├── frontend/             # Aplicación SPA en React (Login y Dashboard)
 │
-├── NexoHogar.slnx
-└── README.md
+├── src/
+│   ├── Core.Domain/      # Entidades puras, Enums (Roles) y excepciones
+│   ├── Core.Application/ # Interfaces, DTOs, Validadores y Servicios (Auth, KPI)
+│   ├── Infrastructure/   # DbContext, Fluent API, Repositorios, JWT y Seeder
+│   └── Presentation.API/ # Controladores, Middleware RFC 7807 y Configuración DI
+│
+└── NexoHogar.slnx
 ```
 
-Cada capa tiene una responsabilidad:
+Cada capa tiene una responsabilidad específica:
 
-- **Core.Domain:** contiene las entidades y enumeraciones del sistema.
-- **Core.Application:** contiene las interfaces y los servicios de aplicación.
-- **Infrastructure:** contiene las implementaciones de los repositorios.
-- **Presentation.API:** contiene la API, los endpoints y la configuración del proyecto.
+- **Core.Domain:** Contiene las entidades y enumeraciones del sistema. No tiene dependencias a paquetes externos.
+- **Core.Application:** Alberga las interfaces, DTOs, la lógica de negocio y las validaciones (FluentValidation).
+- **Infrastructure:** Implementa el acceso a datos (PostgreSQL), la seguridad (JWT/Hash) y los repositorios.
+- **Presentation.API:** Expone los endpoints HTTP, maneja el pipeline de middleware y configura CORS.
+- **Frontend:** Interfaz de usuario construida con React para consumir la API REST.
 
-## Entidades creadas
+## Entidades y Base de Datos
 
-Para esta primera versión se definieron cinco entidades:
+El modelo de datos abarca el flujo completo del negocio e incluye entidades como: `Cliente`, `Contrato`, `Técnico`, `Cuadrilla`, `Material`, `Herramienta`, `OrdenServicio`, `Usuario` y relaciones transaccionales como `ConsumoOrden` y `CuadrillaTecnico`.
 
-- **Cliente:** información de los clientes.
-- **Contrato:** datos de los contratos de servicio.
-- **Técnico:** información de los técnicos y sus especialidades.
-- **Cuadrilla:** equipos de trabajo.
-- **OrdenServicio:** solicitudes de servicio y su asignación.
+Todas las entidades heredan de `BaseEntity`, que incluye un identificador único (`Guid`), fechas de auditoría (`CreatedAt`, `LastModifiedAt`) y campos para el borrado lógico (`IsDeleted`, `DeletedAt`).
 
-Todas las entidades heredan de `BaseEntity`, que incluye un identificador único (`Guid`) y la fecha de creación (`CreatedAt`).
+## Seguridad y Middleware
 
-## Inyección de dependencias
+Se implementó un Middleware global para gestionar las excepciones de la API, devolviendo respuestas estandarizadas mediante `ProblemDetails` (RFC 7807). Se contemplan códigos como:
 
-Se configuró la inyección de dependencias de .NET para conectar los servicios con sus respectivas interfaces e implementaciones.
+| Excepción / Caso | Código HTTP | Descripción |
+|---|---:|---|
+| `KeyNotFoundException` | 404 | Recurso no encontrado. |
+| `InvalidOperationException` | 400 | Solicitud inválida o regla de negocio incumplida. |
+| Conflictos de negocio | 409 | Conflicto en el estado del recurso. |
+| `Exception` | 500 | Error interno del servidor (sin exponer trazas). |
 
-También se realizaron pruebas para comprobar los tres ciclos de vida:
+Para la seguridad, el sistema utiliza autenticación Stateless con JWT. Al iniciar sesión, la API valida las credenciales contra la base de datos y emite un token firmado con los *claims* del usuario. Los endpoints están protegidos con `[Authorize]` y restringidos por roles (`Admin` y `Employee`).
 
-- **Transient:** genera una instancia nueva cada vez que se solicita.
-- **Scoped:** mantiene la misma instancia durante una solicitud HTTP.
-- **Singleton:** utiliza una única instancia durante toda la ejecución de la aplicación.
+### Usuarios Semilla (Data Seeding)
 
-Se creó un ejemplo con el servicio y el repositorio de clientes para comprobar la comunicación entre las capas.
+Al arrancar el sistema por primera vez, se crean automáticamente dos usuarios para pruebas:
 
-El repositorio utilizado en esta fase almacena los datos en memoria. La conexión con PostgreSQL se desarrollará posteriormente.
+- **Administrador:** `admin` / `Admin123!` (Permisos totales: consultar, crear y eliminar).
+- **Empleado:** `empleado` / `Empleado123!` (Puede consultar y crear, pero no eliminar).
 
-## Middleware de excepciones
+## Endpoints Principales y de Prueba
 
-Se implementó un middleware para gestionar los errores de la API y devolver respuestas mediante `ProblemDetails`, siguiendo el formato RFC 7807.
-
-Se contemplaron los siguientes casos:
-
-| Excepción | Código HTTP |
-|---|---:|
-| KeyNotFoundException | 404 |
-| InvalidOperationException | 400 |
-| Exception | 500 |
-
-En el caso de los errores internos (500), la respuesta no muestra información técnica ni trazas de ejecución.
-
-## Endpoints de prueba
-
-Se crearon los siguientes endpoints para comprobar el funcionamiento de la API:
+### Endpoints de Negocio (Fase 2 y 3)
 
 | Método | Endpoint | Descripción |
 |---|---|---|
-| GET | `/health` | Comprueba que la API está funcionando. |
-| GET | `/prueba-error/404` | Prueba el error 404. |
-| GET | `/prueba-error/400` | Prueba el error 400. |
-| GET | `/prueba-error/500` | Prueba el error 500. |
-| GET | `/prueba-di` | Prueba la inyección de dependencias del servicio de clientes. |
-| GET | `/prueba-ciclos-vida` | Comprueba los ciclos de vida de DI. |
+| POST | `/api/auth/login` | Autenticación y generación de Token JWT. |
+| GET | `/api/kpi/...` | Consulta de indicadores (contratos por vencer, ocupación, etc.). |
+| GET | `/api/clientes` | Listar clientes (Admin y Employee). |
+| DELETE | `/api/clientes/{id}` | Eliminar cliente lógicamente (Solo Admin). |
 
-## Requisitos
+### Endpoints de Prueba (Middleware RFC 7807)
 
-- Tener instalado el SDK de .NET 10.
-- Tener Git instalado.
+| Método | Endpoint | Descripción |
+|---|---|---|
+| GET | `/health` | Verificación básica del estado de la API. |
+| GET | `/api/clientes/error-404` | Fuerza un error 404 (Not Found). |
+| GET | `/api/clientes/error-400` | Fuerza un error 400 (Bad Request). |
+| GET | `/api/clientes/error-409` | Fuerza un error 409 (Conflict). |
 
 ## Cómo ejecutar el proyecto
 
-Clonar el repositorio:
+### Requisitos Previos
+
+- SDK de .NET 10
+- Node.js (v20 o superior)
+- PostgreSQL 15
+- Herramienta `dotnet-ef` (instalar con `dotnet tool install --global dotnet-ef`)
+
+### 1. Backend (API .NET)
+
+Clonar el repositorio y entrar en la carpeta del proyecto:
 
 ```bash
 git clone https://github.com/reiunet/NexoHogar.git
-```
-
-Entrar en la carpeta del proyecto:
-
-```bash
 cd NexoHogar
 ```
 
-Restaurar las dependencias:
+Restaurar dependencias y compilar:
 
 ```bash
 dotnet restore
+dotnet build
 ```
 
-Compilar la solución:
+Aplicar migraciones a la base de datos (requiere PostgreSQL en ejecución):
 
 ```bash
-dotnet build
+dotnet ef database update --project src/Infrastructure --startup-project src/Presentation.API
 ```
 
 Ejecutar la API:
@@ -128,7 +133,19 @@ Ejecutar la API:
 dotnet run --project src/Presentation.API
 ```
 
-La dirección local de la API aparecerá en la consola al iniciar la aplicación.
+La API estará disponible en el puerto indicado por la consola (por defecto `http://localhost:5292`).
+
+### 2. Frontend (React)
+
+En una nueva terminal, dentro de la carpeta del proyecto:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+La interfaz visual estará disponible en `http://localhost:5173`.
 
 ## Autores
 
